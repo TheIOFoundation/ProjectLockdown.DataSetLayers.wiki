@@ -3,10 +3,6 @@
 ***
 
 
-# NOTE: This page is temporary until it's moved to the Repo structure as DSL documentation.
-
-
-
 # Table of Contents
 1. [Abstract](#Abstract)
 2. [Definitions](#Definitions)
