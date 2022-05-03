@@ -1,18 +1,7 @@
-Welcome to the ProjectLockdown.Sources wiki!
+<a id="top"></a>
+![logo](http://TIOF.Click/PLDWikiHeader)
+
+# [FIND ALL THE INFORMATION ABOUT THE PROJECT LOCKDOWN INITIATIVE IN ITS DOCUMENTATION SITE](https://TIOF.Click/PLDDocs)
 
 
-General Editors Guidelines (IS & CS)
-
-ML info
-
-Direct Feed Info(?)
-
-DSL definitions
-Sources definitions (per territory)
-(generate from DB >> Write Wiki)
-
-
-Editors Guide
-
-Use Discussions for Deliberations
 
